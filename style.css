@@ -18,7 +18,8 @@ body{
     flex-direction:column;
     height:100vh;
     transition:.4s;
-    overflow: hidden;
+    overflow-x:hidden;
+    overflow-y:auto;
     position: relative;
 }
 
@@ -438,4 +439,71 @@ body{
     align-items:center;
     gap:15px;
     margin-bottom:15px;
+}
+@media (max-width:768px){
+
+    body{
+        height:auto;
+        min-height:100vh;
+        overflow:auto;
+        padding:20px 10px;
+    }
+
+    h1{
+        font-size:34px;
+        text-align:center;
+    }
+
+    .game-container{
+        width:100%;
+        max-width:380px;
+        padding:20px;
+    }
+
+    .board{
+        grid-template-columns:repeat(3,85px);
+        gap:8px;
+        justify-content:center;
+    }
+
+    .cell{
+        width:85px;
+        height:85px;
+        font-size:38px;
+    }
+
+    .scoreboard{
+        position:static;
+        transform:none;
+        flex-direction:row;
+        justify-content:center;
+        gap:10px;
+        margin:15px 0;
+    }
+
+    .score-card{
+        width:120px;
+        padding:10px;
+    }
+
+    #playerSetup input,
+    #playerSetup button,
+    #welcomeScreen button{
+        width:100%;
+    }
+
+    .game-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    button{
+        width:100%;
+    }
+
+    .theme-switch{
+        top:10px;
+        right:10px;
+        transform:scale(.9);
+    }
 }
