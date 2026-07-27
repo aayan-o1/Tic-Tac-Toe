@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="theme-switch">
+    <span>🌙</span>
+
+    <label class="switch">
+        <input type="checkbox" id="themeToggle">
+        <span class="slider"></span>
+    </label>
+
+    <span>☀️</span>
+</div>
+
+<h1>Tic Tac Toe</h1>
+
+<div class="game-container">
+    <div id="welcomeScreen">
+        <h2>Select Game Mode</h2>
+
+        <button id="choosePVP">👥 Player vs Player</button>
+        <button id="chooseAI">🤖 Player vs Computer</button>
+    </div>
+    <div id="playerSetup" style="display:none;">
+
+    <h2 id="setupTitle"></h2>
+
+    <input type="text" id="player1" placeholder="Enter Player 1 Name">
+
+    <p class="symbol-title">Choose Your Symbol</p>
+
+    <div id="symbolSelect">
+        <input type="radio" id="symbolX" name="symbol" value="X" checked>
+        <label for="symbolX">X</label>
+
+        <input type="radio" id="symbolO" name="symbol" value="O">
+        <label for="symbolO">O</label>
+    </div>
+
+    <input type="text" id="player2" placeholder="Enter Player 2 Name">
+
+    <button id="startGame">Start Game</button>
+
+</div>
+    <div id="gameScreen">
+
+        <h2 id="status"></h2>
+
+        <div class="scoreboard">
+
+    <div class="score-card">
+        <h3 id="player1Label">Player 1</h3>
+        <span id="xScore">0</span>
+    </div>
+
+    <div class="score-card">
+        <h3 id="player2Label">Player 2</h3>
+        <span id="oScore">0</span>
+    </div>
+
+</div>
+
+        <div class="board">
+
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+<div class="game-buttons">
+    <button id="restart">Restart Game</button>
+    <button id="backBtn">⬅ Back</button>
+</div>
+    </div>
+
+</div>
+
+<!-- Popup -->
+<div id="popup" class="popup hidden">
+    <div class="popup-content">
+        <h2 id="popupText"></h2>
+        <button id="closePopup">Play Again</button>
+    </div>
+</div>
+
+<p class="footer">
+    Developed by <span>@Aayan</span>
+</p>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</body>
+</html>
